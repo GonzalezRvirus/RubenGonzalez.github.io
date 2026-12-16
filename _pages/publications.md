@@ -293,6 +293,12 @@ function updateToggleButtonText() {
     <span class="collapse-icon">▼</span>
   </div>
   <div class="area-content">
+
+    <div class="paper">
+      <div class="paper-title">Host developmental stage and aging modulate the evolution of virus fitness and virulence</div>
+      <div class="paper-authors">Elena SF†, Carrasco JL, Castiglioni VG, Corrêa RL, <strong>González R</strong>, Herek D, Legarda EG, Martín S, Melero I, Sabater-Muñoz B, Toft C</div>
+      <div class="paper-journal"><em>Advances in Virus Research</em> (2026) In press</div>
+    </div>
     
     <div class="paper">
       <div class="paper-title">Enteric viral infections promote systemic accelerated aging in <em>Drosophila</em></div>
@@ -355,7 +361,13 @@ function updateToggleButtonText() {
     <span class="collapse-icon">▼</span>
   </div>
   <div class="area-content">
-
+    
+    <div class="paper">
+      <div class="paper-title">Parasitism to mutualism shift during a viral infection in <em>Drosophila</em> under thermal stress</div>
+      <div class="paper-authors"><strong>González R†</strong>, Castelló-Sanjuán M, Butković A, Blanc H, Belavilas-Trovas A, Nigg J, Saleh MC†</div>
+      <div class="paper-journal"><em>bioRxiv</em> [preprint] (2026) 10.64898/2026.10.31.763142</div>
+    </div>
+    
     <div class="paper">
       <div class="paper-title">Cosmic silence and viral noise: transcriptomic crosstalk in <em>Caenorhabditis elegans</em> under simulated space conditions</div>
       <div class="paper-authors">Villena-Giménez A*, Legarda EG*, <strong>González R</strong>, Castiglioni VG, Elena SF†</div>
@@ -400,6 +412,12 @@ function updateToggleButtonText() {
   </div>
   <div class="area-content">
 
+    <div class="paper">
+      <div class="paper-title">Evolutionary dynamics of RNA viruses during persistent infection in <em>Drosophila melanogaster</em></div>
+      <div class="paper-authors">Butković A, Blanc H, Castelló-Sanjuán M, Saleh MC†, <strong>González R†</strong></div>
+      <div class="paper-journal"><em>bioRxiv</em> [preprint] (2026) 10.64898/2026.11.11.765870</div>
+    </div>
+    
     <div class="paper">
       <div class="paper-title">Experimental evolution of an RNA virus in <em>Caenorhabditis elegans</em></div>
       <div class="paper-authors">Castiglioni VG, Olmo-Uceda MJ, Martín S, Félix M-A, <strong>González R†</strong>, Elena SF†</div>
@@ -522,4 +540,4 @@ function updateToggleButtonText() {
   </div>
 </div>
 
-<div class="pub-footer">Updated October 2026</div>
+<div class="pub-footer">Updated December 2026</div>
